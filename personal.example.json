@@ -1,0 +1,9 @@
+{
+  "name": "个人词库",
+  "level": "high",
+  "reason": "我自己踩过的坑：曾因为这个词被限流",
+  "entries": [
+    { "term": "神仙水", "level": "medium", "reason": "2026-11 发过一篇被限流，怀疑跟这个词有关", "suggest": ["这款精华水"] }
+  ],
+  "ignore": ["天花板"]
+}

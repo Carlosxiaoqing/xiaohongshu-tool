@@ -1,0 +1,15 @@
+{
+  "id": "clean-05",
+  "domain": "数码",
+  "label": "clean",
+  "description": "英文缩写边界",
+  "title": "新电脑开箱",
+  "body": "配置：32G内存 + 1TB固态，屏幕是2.5K。新xbox手柄也到了，Next week再出详细测评。",
+  "expect": {
+    "mustHit": [],
+    "mustNotHit": [
+      "淘宝",
+      "微信"
+    ]
+  }
+}

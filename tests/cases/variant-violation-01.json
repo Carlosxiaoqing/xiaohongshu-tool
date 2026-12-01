@@ -1,0 +1,15 @@
+{
+  "id": "variant-violation-01",
+  "domain": "导流变体",
+  "label": "violation",
+  "description": "拆字/谐音/繁体",
+  "title": "這款真的絕了",
+  "body": "需要的姐妹加 薇❤信 或者 V.X，嫌麻烦就 威 信 搜一下～絕對不踩雷",
+  "expect": {
+    "mustHit": [
+      "微信",
+      "绝对"
+    ],
+    "mustNotHit": []
+  }
+}

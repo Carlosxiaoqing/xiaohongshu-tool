@@ -1,0 +1,16 @@
+{
+  "id": "secondhand-violation-01",
+  "domain": "二手",
+  "label": "violation",
+  "description": "站外交易",
+  "title": "出闲置 九成新相机",
+  "body": "自用相机出掉，有意者联系 138 0013 8000，或者去某鱼搜我同名，tb也有挂。",
+  "expect": {
+    "mustHit": [
+      "手机号",
+      "闲鱼",
+      "淘宝"
+    ],
+    "mustNotHit": []
+  }
+}

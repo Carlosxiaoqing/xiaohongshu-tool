@@ -1,0 +1,17 @@
+{
+  "id": "medical-violation-01",
+  "domain": "保健",
+  "label": "violation",
+  "description": "保健功效",
+  "title": "爸妈都在吃的养生茶",
+  "body": "坚持喝能降血压降血糖，还能提高免疫力，比吃药管用，药到病除！",
+  "expect": {
+    "mustHit": [
+      "降血压",
+      "降血糖",
+      "提高免疫力",
+      "药到病除"
+    ],
+    "mustNotHit": []
+  }
+}

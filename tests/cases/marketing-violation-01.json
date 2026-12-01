@@ -1,0 +1,19 @@
+{
+  "id": "marketing-violation-01",
+  "domain": "美妆",
+  "label": "violation",
+  "description": "贬低+价格极限",
+  "title": "大牌平替 吊打贵妇面霜",
+  "body": "某大牌就是智商税，这款史低价才39，跳楼价错过再等一年，厂家直销假一赔十。",
+  "expect": {
+    "mustHit": [
+      "吊打",
+      "智商税",
+      "史低",
+      "跳楼价",
+      "错过再等一年",
+      "工厂直销"
+    ],
+    "mustNotHit": []
+  }
+}

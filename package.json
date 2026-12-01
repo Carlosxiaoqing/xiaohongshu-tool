@@ -1,0 +1,14 @@
+{
+  "name": "xiaohongshu-tool",
+  "version": "0.1.0",
+  "description": "小红书笔记合规检测：规则引擎 + AI 审核",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "node rules/cli.js",
+    "test": "node --test tests/*.test.js",
+    "eval": "node tests/eval.js",
+    "review": "node ai/cli.js"
+  },
+  "engines": { "node": ">=18" }
+}

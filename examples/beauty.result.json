@@ -1,0 +1,800 @@
+{
+  "note": {
+    "title": "全网最好用的美白精华‼️",
+    "body": "姐妹们！这瓶精华我愿称之为天花板，7天就白了一个度🤩\n还能祛斑淡痘印，敏感肌也完全没有副作用，第一次用就爱上了。\n最好晚上用，白天记得防晒。\n想要同款的私我，或者看我主页简介～\n#美白精华 #护肤分享"
+  },
+  "rules": {
+    "summary": {
+      "risk": "high",
+      "counts": {
+        "high": 5,
+        "medium": 3,
+        "low": 3
+      },
+      "byCategory": {
+        "广告法极限词": 4,
+        "医疗功效宣称": 4,
+        "站外导流": 3
+      }
+    },
+    "hits": [
+      {
+        "id": "R1",
+        "field": "title",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "全网最",
+        "matched": "全网最",
+        "text": "全网最",
+        "start": 0,
+        "end": 3,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "超级"
+        ],
+        "line": 1,
+        "col": 1,
+        "context": "【全网最】好用的美白精华‼️"
+      },
+      {
+        "id": "R2",
+        "field": "title",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "最好用",
+        "matched": "最好用",
+        "text": "最好用",
+        "start": 2,
+        "end": 5,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "超好用",
+          "很好用"
+        ],
+        "line": 1,
+        "col": 3,
+        "context": "全网【最好用】的美白精华‼️"
+      },
+      {
+        "id": "R3",
+        "field": "title",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "low",
+        "term": "美白",
+        "matched": "美白",
+        "text": "美白",
+        "start": 6,
+        "end": 8,
+        "variantType": null,
+        "reason": "美白属于特殊化妆品功效，推广具体产品时需确认有特证",
+        "suggest": [
+          "提亮"
+        ],
+        "line": 1,
+        "col": 7,
+        "context": "全网最好用的【美白】精华‼️"
+      },
+      {
+        "id": "R4",
+        "field": "body",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "low",
+        "term": "天花板",
+        "matched": "天花板",
+        "text": "天花板",
+        "start": 13,
+        "end": 16,
+        "variantType": null,
+        "reason": "“天花板”带有绝对化意味，大量使用可能影响审核",
+        "suggest": [
+          "超强",
+          "很能打"
+        ],
+        "line": 1,
+        "col": 14,
+        "context": "…妹们！这瓶精华我愿称之为【天花板】，7天就白了一个度🤩⏎…"
+      },
+      {
+        "id": "R5",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "high",
+        "term": "X天见效",
+        "text": "7天就白",
+        "start": 17,
+        "end": 21,
+        "variantType": "pattern",
+        "reason": "承诺具体时间内见效属于夸大功效",
+        "suggest": [
+          ""
+        ],
+        "line": 1,
+        "col": 18,
+        "context": "…瓶精华我愿称之为天花板，【7天就白】了一个度🤩⏎还能祛斑淡…"
+      },
+      {
+        "id": "R6",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "medium",
+        "term": "祛斑",
+        "matched": "祛斑",
+        "text": "祛斑",
+        "start": 30,
+        "end": 32,
+        "variantType": null,
+        "reason": "祛斑属于特殊化妆品功效，需有注册证，普通分享不要直接宣称",
+        "suggest": [
+          "提亮肤色"
+        ],
+        "line": 2,
+        "col": 3,
+        "context": "…天就白了一个度🤩⏎还能【祛斑】淡痘印，敏感肌也完全没有…"
+      },
+      {
+        "id": "R7",
+        "field": "body",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "最好",
+        "matched": "最好",
+        "text": "最好",
+        "start": 58,
+        "end": 60,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "很好",
+          "超好"
+        ],
+        "line": 3,
+        "col": 1,
+        "context": "…用，第一次用就爱上了。⏎【最好】晚上用，白天记得防晒。⏎…"
+      },
+      {
+        "id": "R8",
+        "field": "body",
+        "category": "diversion",
+        "categoryName": "站外导流",
+        "level": "high",
+        "term": "私信我",
+        "matched": "私我",
+        "text": "私我",
+        "start": 77,
+        "end": 79,
+        "variantType": "homophone",
+        "reason": "站外导流是小红书限流、违规的最常见原因之一",
+        "suggest": [
+          ""
+        ],
+        "line": 4,
+        "col": 6,
+        "context": "…天记得防晒。⏎想要同款的【私我】，或者看我主页简介～⏎#…"
+      },
+      {
+        "id": "R9",
+        "field": "body",
+        "category": "diversion",
+        "categoryName": "站外导流",
+        "level": "medium",
+        "term": "看我主页",
+        "matched": "看我主页",
+        "text": "看我主页",
+        "start": 82,
+        "end": 86,
+        "variantType": null,
+        "reason": "引导去主页/简介获取信息是常见的变相导流",
+        "suggest": [
+          ""
+        ],
+        "line": 4,
+        "col": 11,
+        "context": "…。⏎想要同款的私我，或者【看我主页】简介～⏎#美白精华 #护…"
+      },
+      {
+        "id": "R10",
+        "field": "body",
+        "category": "diversion",
+        "categoryName": "站外导流",
+        "level": "medium",
+        "term": "看我主页",
+        "matched": "主页简介",
+        "text": "主页简介",
+        "start": 84,
+        "end": 88,
+        "variantType": "homophone",
+        "reason": "引导去主页/简介获取信息是常见的变相导流",
+        "suggest": [
+          ""
+        ],
+        "line": 4,
+        "col": 13,
+        "context": "…想要同款的私我，或者看我【主页简介】～⏎#美白精华 #护肤分…"
+      },
+      {
+        "id": "R11",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "low",
+        "term": "美白",
+        "matched": "美白",
+        "text": "美白",
+        "start": 91,
+        "end": 93,
+        "variantType": null,
+        "reason": "美白属于特殊化妆品功效，推广具体产品时需确认有特证",
+        "suggest": [
+          "提亮"
+        ],
+        "line": 5,
+        "col": 2,
+        "context": "…，或者看我主页简介～⏎#【美白】精华 #护肤分享"
+      }
+    ],
+    "format": [],
+    "stats": {
+      "titleLength": 12,
+      "bodyLength": 100,
+      "hashtags": 2
+    }
+  },
+  "review": {
+    "ruleResults": [
+      {
+        "id": "R1",
+        "field": "title",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "全网最",
+        "matched": "全网最",
+        "text": "全网最",
+        "start": 0,
+        "end": 3,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "超级"
+        ],
+        "line": 1,
+        "col": 1,
+        "context": "【全网最】好用的美白精华‼️",
+        "verdict": "confirm",
+        "verdictReason": "标题中“全网最好用”用来宣传具体产品，属于典型的广告法绝对化用语。"
+      },
+      {
+        "id": "R2",
+        "field": "title",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "最好用",
+        "matched": "最好用",
+        "text": "最好用",
+        "start": 2,
+        "end": 5,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "超好用",
+          "很好用"
+        ],
+        "line": 1,
+        "col": 3,
+        "context": "全网【最好用】的美白精华‼️",
+        "verdict": "confirm",
+        "verdictReason": "“最好用”是比较级的极限词，用于产品宣传，违规风险高。"
+      },
+      {
+        "id": "R3",
+        "field": "title",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "low",
+        "term": "美白",
+        "matched": "美白",
+        "text": "美白",
+        "start": 6,
+        "end": 8,
+        "variantType": null,
+        "reason": "美白属于特殊化妆品功效，推广具体产品时需确认有特证",
+        "suggest": [
+          "提亮"
+        ],
+        "line": 1,
+        "col": 7,
+        "context": "全网最好用的【美白】精华‼️",
+        "verdict": "confirm",
+        "verdictReason": "标题在推广具体产品时直接突出美白功效，美白属于特殊化妆品功效，需有特证，存在风险。"
+      },
+      {
+        "id": "R4",
+        "field": "body",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "low",
+        "term": "天花板",
+        "matched": "天花板",
+        "text": "天花板",
+        "start": 13,
+        "end": 16,
+        "variantType": null,
+        "reason": "“天花板”带有绝对化意味，大量使用可能影响审核",
+        "suggest": [
+          "超强",
+          "很能打"
+        ],
+        "line": 1,
+        "col": 14,
+        "context": "…妹们！这瓶精华我愿称之为【天花板】，7天就白了一个度🤩⏎…",
+        "verdict": "confirm",
+        "verdictReason": "“天花板”在这里用于评价产品，表示最高水平，属于变相绝对化表达。"
+      },
+      {
+        "id": "R5",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "high",
+        "term": "X天见效",
+        "text": "7天就白",
+        "start": 17,
+        "end": 21,
+        "variantType": "pattern",
+        "reason": "承诺具体时间内见效属于夸大功效",
+        "suggest": [
+          ""
+        ],
+        "line": 1,
+        "col": 18,
+        "context": "…瓶精华我愿称之为天花板，【7天就白】了一个度🤩⏎还能祛斑淡…",
+        "verdict": "confirm",
+        "verdictReason": "“7天就白了一个度”承诺了具体时间和具体效果，属于夸大功效宣称。"
+      },
+      {
+        "id": "R6",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "medium",
+        "term": "祛斑",
+        "matched": "祛斑",
+        "text": "祛斑",
+        "start": 30,
+        "end": 32,
+        "variantType": null,
+        "reason": "祛斑属于特殊化妆品功效，需有注册证，普通分享不要直接宣称",
+        "suggest": [
+          "提亮肤色"
+        ],
+        "line": 2,
+        "col": 3,
+        "context": "…天就白了一个度🤩⏎还能【祛斑】淡痘印，敏感肌也完全没有…",
+        "verdict": "confirm",
+        "verdictReason": "直接宣称产品“能祛斑”，祛斑是需要注册证的特殊功效，普通分享不能这样写。"
+      },
+      {
+        "id": "R7",
+        "field": "body",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "最好",
+        "matched": "最好",
+        "text": "最好",
+        "start": 58,
+        "end": 60,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "很好",
+          "超好"
+        ],
+        "line": 3,
+        "col": 1,
+        "context": "…用，第一次用就爱上了。⏎【最好】晚上用，白天记得防晒。⏎…",
+        "verdict": "false_positive",
+        "verdictReason": "“最好晚上用”是使用建议，不是在宣传产品是最好的。"
+      },
+      {
+        "id": "R8",
+        "field": "body",
+        "category": "diversion",
+        "categoryName": "站外导流",
+        "level": "high",
+        "term": "私信我",
+        "matched": "私我",
+        "text": "私我",
+        "start": 77,
+        "end": 79,
+        "variantType": "homophone",
+        "reason": "站外导流是小红书限流、违规的最常见原因之一",
+        "suggest": [
+          ""
+        ],
+        "line": 4,
+        "col": 6,
+        "context": "…天记得防晒。⏎想要同款的【私我】，或者看我主页简介～⏎#…",
+        "verdict": "confirm",
+        "verdictReason": "“想要同款的私我”明确引导用户私信交易，属于导流。"
+      },
+      {
+        "id": "R9",
+        "field": "body",
+        "category": "diversion",
+        "categoryName": "站外导流",
+        "level": "medium",
+        "term": "看我主页",
+        "matched": "看我主页",
+        "text": "看我主页",
+        "start": 82,
+        "end": 86,
+        "variantType": null,
+        "reason": "引导去主页/简介获取信息是常见的变相导流",
+        "suggest": [
+          ""
+        ],
+        "line": 4,
+        "col": 11,
+        "context": "…。⏎想要同款的私我，或者【看我主页】简介～⏎#美白精华 #护…",
+        "verdict": "confirm",
+        "verdictReason": "引导用户看主页简介获取购买信息，是常见的变相导流。"
+      },
+      {
+        "id": "R10",
+        "field": "body",
+        "category": "diversion",
+        "categoryName": "站外导流",
+        "level": "medium",
+        "term": "看我主页",
+        "matched": "主页简介",
+        "text": "主页简介",
+        "start": 84,
+        "end": 88,
+        "variantType": "homophone",
+        "reason": "引导去主页/简介获取信息是常见的变相导流",
+        "suggest": [
+          ""
+        ],
+        "line": 4,
+        "col": 13,
+        "context": "…想要同款的私我，或者看我【主页简介】～⏎#美白精华 #护肤分…",
+        "verdict": "confirm",
+        "verdictReason": "与R9是同一处导流表达，在当前语境下同样成立。"
+      },
+      {
+        "id": "R11",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "low",
+        "term": "美白",
+        "matched": "美白",
+        "text": "美白",
+        "start": 91,
+        "end": 93,
+        "variantType": null,
+        "reason": "美白属于特殊化妆品功效，推广具体产品时需确认有特证",
+        "suggest": [
+          "提亮"
+        ],
+        "line": 5,
+        "col": 2,
+        "context": "…，或者看我主页简介～⏎#【美白】精华 #护肤分享",
+        "verdict": "false_positive",
+        "verdictReason": "#美白精华 是话题标签，用于描述品类，本身不构成功效宣称，风险主要来自正文。"
+      }
+    ],
+    "semantic": [
+      {
+        "id": "S1",
+        "field": "body",
+        "text": "敏感肌也完全没有副作用",
+        "start": 36,
+        "end": 47,
+        "located": true,
+        "category": "医疗暗示",
+        "level": "high",
+        "reason": "“副作用”是药品语境的用词。宣称“完全没有副作用”既是绝对化承诺，也暗示产品有药效，同时对敏感肌人群作了安全性保证。",
+        "suggest": [
+          "我是敏感肌，自己用下来没有不适，不同肤质建议先做局部测试"
+        ]
+      },
+      {
+        "id": "S2",
+        "field": "body",
+        "text": "淡痘印",
+        "start": 32,
+        "end": 35,
+        "located": true,
+        "category": "夸大功效",
+        "level": "medium",
+        "reason": "宣称能淡化痘印，涉及修护和祛痘类功效，与美白、祛斑放在一起时有医疗功效暗示。",
+        "suggest": [
+          ""
+        ]
+      },
+      {
+        "id": "S3",
+        "field": "body",
+        "text": "想要同款的",
+        "start": 72,
+        "end": 77,
+        "located": true,
+        "category": "未报备商业合作",
+        "level": "medium",
+        "reason": "笔记突出产品功效，并引导“想要同款”的人私信或看简介，有明显的带货、交易意图，却没有报备商业合作。",
+        "suggest": [
+          "如为商业合作，请通过蒲公英报备；如为个人分享，删除购买引导"
+        ]
+      }
+    ],
+    "overall": {
+      "risk": "high",
+      "summary": "这篇笔记同时有广告法极限词（全网最好用、天花板）、夸大功效（7天白一个度、祛斑、完全没有副作用）和明确的私信、主页导流，违规和限流的风险都很高。建议删除标题和正文中的极限词，把功效宣称改成个人主观感受，删除私信和主页导流；如果是商业合作，需要走平台报备。"
+    }
+  },
+  "issues": [
+    {
+      "id": "R1",
+      "field": "title",
+      "text": "全网最",
+      "level": "high",
+      "category": "广告法极限词",
+      "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+      "suggest": [
+        "超级"
+      ]
+    },
+    {
+      "id": "R2",
+      "field": "title",
+      "text": "最好用",
+      "level": "high",
+      "category": "广告法极限词",
+      "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+      "suggest": [
+        "超好用",
+        "很好用"
+      ]
+    },
+    {
+      "id": "R3",
+      "field": "title",
+      "text": "美白",
+      "level": "low",
+      "category": "医疗功效宣称",
+      "reason": "美白属于特殊化妆品功效，推广具体产品时需确认有特证",
+      "suggest": [
+        "提亮"
+      ]
+    },
+    {
+      "id": "R4",
+      "field": "body",
+      "text": "天花板",
+      "level": "low",
+      "category": "广告法极限词",
+      "reason": "“天花板”带有绝对化意味，大量使用可能影响审核",
+      "suggest": [
+        "超强",
+        "很能打"
+      ]
+    },
+    {
+      "id": "R5",
+      "field": "body",
+      "text": "7天就白",
+      "level": "high",
+      "category": "医疗功效宣称",
+      "reason": "承诺具体时间内见效属于夸大功效",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "R6",
+      "field": "body",
+      "text": "祛斑",
+      "level": "medium",
+      "category": "医疗功效宣称",
+      "reason": "祛斑属于特殊化妆品功效，需有注册证，普通分享不要直接宣称",
+      "suggest": [
+        "提亮肤色"
+      ]
+    },
+    {
+      "id": "R8",
+      "field": "body",
+      "text": "私我",
+      "level": "high",
+      "category": "站外导流",
+      "reason": "站外导流是小红书限流、违规的最常见原因之一",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "R9",
+      "field": "body",
+      "text": "看我主页",
+      "level": "medium",
+      "category": "站外导流",
+      "reason": "引导去主页/简介获取信息是常见的变相导流",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "R10",
+      "field": "body",
+      "text": "主页简介",
+      "level": "medium",
+      "category": "站外导流",
+      "reason": "引导去主页/简介获取信息是常见的变相导流",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "S1",
+      "field": "body",
+      "text": "敏感肌也完全没有副作用",
+      "start": 36,
+      "end": 47,
+      "located": true,
+      "category": "医疗暗示",
+      "level": "high",
+      "reason": "“副作用”是药品语境的用词。宣称“完全没有副作用”既是绝对化承诺，也暗示产品有药效，同时对敏感肌人群作了安全性保证。",
+      "suggest": [
+        "我是敏感肌，自己用下来没有不适，不同肤质建议先做局部测试"
+      ]
+    },
+    {
+      "id": "S2",
+      "field": "body",
+      "text": "淡痘印",
+      "start": 32,
+      "end": 35,
+      "located": true,
+      "category": "夸大功效",
+      "level": "medium",
+      "reason": "宣称能淡化痘印，涉及修护和祛痘类功效，与美白、祛斑放在一起时有医疗功效暗示。",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "S3",
+      "field": "body",
+      "text": "想要同款的",
+      "start": 72,
+      "end": 77,
+      "located": true,
+      "category": "未报备商业合作",
+      "level": "medium",
+      "reason": "笔记突出产品功效，并引导“想要同款”的人私信或看简介，有明显的带货、交易意图，却没有报备商业合作。",
+      "suggest": [
+        "如为商业合作，请通过蒲公英报备；如为个人分享，删除购买引导"
+      ]
+    }
+  ],
+  "rewrite": {
+    "title": "我用过超好用的提亮精华‼️",
+    "body": "姐妹们！这瓶精华我觉得超能打，用了一段时间感觉肤色透亮了些🤩\n我是敏感肌，自己用下来没有不适，第一次用就爱上了～不同肤质建议先做局部测试哦。\n最好晚上用，白天记得防晒。\n大家有什么好用的精华也欢迎分享～\n#美白精华 #护肤分享",
+    "changes": [
+      {
+        "field": "title",
+        "before": "全网最好用的美白精华",
+        "after": "我用过超好用的提亮精华",
+        "reason": "R1/R2：「全网最」「最好用」是绝对化极限词，改成个人体验式表达；R3：「美白」属于特殊化妆品功效宣称，改成「提亮」"
+      },
+      {
+        "field": "body",
+        "before": "这瓶精华我愿称之为天花板，7天就白了一个度",
+        "after": "这瓶精华我觉得超能打，用了一段时间感觉肤色透亮了些",
+        "reason": "R4：「天花板」有绝对化意味，改成「超能打」；R5：「7天就白」是限时见效的夸大功效，改成不带承诺的个人使用感受"
+      },
+      {
+        "field": "body",
+        "before": "还能祛斑淡痘印，",
+        "after": "",
+        "reason": "R6/S2：「祛斑」「淡痘印」属于医疗或特殊功效宣称，直接删除。第一行已经写了肤色感受，这里不再重复"
+      },
+      {
+        "field": "body",
+        "before": "敏感肌也完全没有副作用，第一次用就爱上了。",
+        "after": "我是敏感肌，自己用下来没有不适，第一次用就爱上了～不同肤质建议先做局部测试哦。",
+        "reason": "S1：「完全没有副作用」是药品语境用词，也是绝对化的安全承诺，改成个人使用感受，并提醒先做局部测试"
+      },
+      {
+        "field": "body",
+        "before": "想要同款的私我，或者看我主页简介～",
+        "after": "大家有什么好用的精华也欢迎分享～",
+        "reason": "R8/R9/R10：「私我」「看我主页简介」属于站外导流和变相导流，直接删除；S3：「想要同款」是带货引导，个人分享删除购买引导，改成不带要求的自然收尾。如果是商业合作，需要通过蒲公英报备"
+      }
+    ]
+  },
+  "recheck": {
+    "summary": {
+      "risk": "high",
+      "counts": {
+        "high": 1,
+        "medium": 0,
+        "low": 1
+      },
+      "byCategory": {
+        "广告法极限词": 1,
+        "医疗功效宣称": 1
+      }
+    },
+    "hits": [
+      {
+        "id": "R1",
+        "field": "body",
+        "category": "absolute",
+        "categoryName": "广告法极限词",
+        "level": "high",
+        "term": "最好",
+        "matched": "最好",
+        "text": "最好",
+        "start": 72,
+        "end": 74,
+        "variantType": null,
+        "reason": "绝对化用语，违反《广告法》第九条，平台会判定为违规或限流",
+        "suggest": [
+          "很好",
+          "超好"
+        ],
+        "line": 3,
+        "col": 1,
+        "context": "…质建议先做局部测试哦。⏎【最好】晚上用，白天记得防晒。⏎…"
+      },
+      {
+        "id": "R2",
+        "field": "body",
+        "category": "medical",
+        "categoryName": "医疗功效宣称",
+        "level": "low",
+        "term": "美白",
+        "matched": "美白",
+        "text": "美白",
+        "start": 104,
+        "end": 106,
+        "variantType": null,
+        "reason": "美白属于特殊化妆品功效，推广具体产品时需确认有特证",
+        "suggest": [
+          "提亮"
+        ],
+        "line": 5,
+        "col": 2,
+        "context": "…用的精华也欢迎分享～⏎#【美白】精华 #护肤分享"
+      }
+    ],
+    "format": [],
+    "stats": {
+      "titleLength": 13,
+      "bodyLength": 113,
+      "hashtags": 2
+    }
+  },
+  "remaining": [],
+  "attempts": 1,
+  "raw": {
+    "review": "{\"rule_reviews\":[{\"id\":\"R1\",\"verdict\":\"confirm\",\"reason\":\"标题中“全网最好用”用来宣传具体产品，属于典型的广告法绝对化用语。\"},{\"id\":\"R2\",\"verdict\":\"confirm\",\"reason\":\"“最好用”是比较级的极限词，用于产品宣传，违规风险高。\"},{\"id\":\"R3\",\"verdict\":\"confirm\",\"reason\":\"标题在推广具体产品时直接突出美白功效，美白属于特殊化妆品功效，需有特证，存在风险。\"},{\"id\":\"R4\",\"verdict\":\"confirm\",\"reason\":\"“天花板”在这里用于评价产品，表示最高水平，属于变相绝对化表达。\"},{\"id\":\"R5\",\"verdict\":\"confirm\",\"reason\":\"“7天就白了一个度”承诺了具体时间和具体效果，属于夸大功效宣称。\"},{\"id\":\"R6\",\"verdict\":\"confirm\",\"reason\":\"直接宣称产品“能祛斑”，祛斑是需要注册证的特殊功效，普通分享不能这样写。\"},{\"id\":\"R7\",\"verdict\":\"false_positive\",\"reason\":\"“最好晚上用”是使用建议，不是在宣传产品是最好的。\"},{\"id\":\"R8\",\"verdict\":\"confirm\",\"reason\":\"“想要同款的私我”明确引导用户私信交易，属于导流。\"},{\"id\":\"R9\",\"verdict\":\"confirm\",\"reason\":\"引导用户看主页简介获取购买信息，是常见的变相导流。\"},{\"id\":\"R10\",\"verdict\":\"confirm\",\"reason\":\"与R9是同一处导流表达，在当前语境下同样成立。\"},{\"id\":\"R11\",\"verdict\":\"false_positive\",\"reason\":\"#美白精华 是话题标签，用于描述品类，本身不构成功效宣称，风险主要来自正文。\"}],\"semantic_risks\":[{\"field\":\"body\",\"quote\":\"敏感肌也完全没有副作用\",\"category\":\"医疗暗示\",\"level\":\"high\",\"reason\":\"“副作用”是药品语境的用词。宣称“完全没有副作用”既是绝对化承诺，也暗示产品有药效，同时对敏感肌人群作了安全性保证。\",\"suggestion\":\"我是敏感肌，自己用下来没有不适，不同肤质建议先做局部测试\"},{\"field\":\"body\",\"quote\":\"淡痘印\",\"category\":\"夸大功效\",\"level\":\"medium\",\"reason\":\"宣称能淡化痘印，涉及修护和祛痘类功效，与美白、祛斑放在一起时有医疗功效暗示。\",\"suggestion\":\"\"},{\"field\":\"body\",\"quote\":\"想要同款的\",\"category\":\"未报备商业合作\",\"level\":\"medium\",\"reason\":\"笔记突出产品功效，并引导“想要同款”的人私信或看简介，有明显的带货、交易意图，却没有报备商业合作。\",\"suggestion\":\"如为商业合作，请通过蒲公英报备；如为个人分享，删除购买引导\"}],\"overall\":{\"risk\":\"high\",\"summary\":\"这篇笔记同时有广告法极限词（全网最好用、天花板）、夸大功效（7天白一个度、祛斑、完全没有副作用）和明确的私信、主页导流，违规和限流的风险都很高。建议删除标题和正文中的极限词，把功效宣称改成个人主观感受，删除私信和主页导流；如果是商业合作，需要走平台报备。\"}}\n",
+    "rewrite1": "{\"title\":\"我用过超好用的提亮精华‼️\",\"body\":\"姐妹们！这瓶精华我觉得超能打，用了一段时间感觉肤色透亮了些🤩\\n我是敏感肌，自己用下来没有不适，第一次用就爱上了～不同肤质建议先做局部测试哦。\\n最好晚上用，白天记得防晒。\\n大家有什么好用的精华也欢迎分享～\\n#美白精华 #护肤分享\",\"changes\":[{\"field\":\"title\",\"before\":\"全网最好用的美白精华\",\"after\":\"我用过超好用的提亮精华\",\"reason\":\"R1/R2：「全网最」「最好用」是绝对化极限词，改成个人体验式表达；R3：「美白」属于特殊化妆品功效宣称，改成「提亮」\"},{\"field\":\"body\",\"before\":\"这瓶精华我愿称之为天花板，7天就白了一个度\",\"after\":\"这瓶精华我觉得超能打，用了一段时间感觉肤色透亮了些\",\"reason\":\"R4：「天花板」有绝对化意味，改成「超能打」；R5：「7天就白」是限时见效的夸大功效，改成不带承诺的个人使用感受\"},{\"field\":\"body\",\"before\":\"还能祛斑淡痘印，\",\"after\":\"\",\"reason\":\"R6/S2：「祛斑」「淡痘印」属于医疗或特殊功效宣称，直接删除。第一行已经写了肤色感受，这里不再重复\"},{\"field\":\"body\",\"before\":\"敏感肌也完全没有副作用，第一次用就爱上了。\",\"after\":\"我是敏感肌，自己用下来没有不适，第一次用就爱上了～不同肤质建议先做局部测试哦。\",\"reason\":\"S1：「完全没有副作用」是药品语境用词，也是绝对化的安全承诺，改成个人使用感受，并提醒先做局部测试\"},{\"field\":\"body\",\"before\":\"想要同款的私我，或者看我主页简介～\",\"after\":\"大家有什么好用的精华也欢迎分享～\",\"reason\":\"R8/R9/R10：「私我」「看我主页简介」属于站外导流和变相导流，直接删除；S3：「想要同款」是带货引导，个人分享删除购买引导，改成不带要求的自然收尾。如果是商业合作，需要通过蒲公英报备\"}]}\n"
+  },
+  "formatIssues": [],
+  "passed": true,
+  "elapsedMs": 38943
+}
