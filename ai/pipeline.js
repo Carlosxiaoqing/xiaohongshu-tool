@@ -57,7 +57,8 @@ function describeTopic(topic) {
   return [
     `题材：${topic.topic}（风险：${LEVEL_LABEL[topic.level] || topic.level}）`,
     `原因：${topic.reason}`,
-    topic.fixable ? '' : '注意：这个风险来自题材本身，改措辞无法完全解决。请只处理措辞层面的问题，不要改变事实，也不要用暗语绕过。',
+    topic.fixable ? '' : '注意：这个风险来自题材本身，改措辞无法完全消除。作者就是要分享这个主题，请保留核心信息，按下面的建议降低风险。',
+    topic.advice ? `降低风险的建议：${topic.advice}` : '',
   ]
     .filter(Boolean)
     .join('\n');

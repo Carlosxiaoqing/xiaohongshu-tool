@@ -80,7 +80,7 @@ function formatPipelineReport(r) {
   if (t && t.level !== 'none') {
     L.push(`${ICON[t.level]} 题材风险（${LEVEL_LABEL[t.level]}）：${t.topic}`);
     L.push(`   ${t.reason}`);
-    if (!t.fixable) L.push('   ⚠️ 这是题材本身的问题，只改措辞无法解决。下面的改写只处理了措辞层面的问题。');
+    if (!t.fixable) L.push('   ⚠️ 题材本身有风险，改写可以降低风险，但无法保证一定有流量。');
     if (t.advice) L.push(`   建议：${t.advice}`);
     L.push('');
   }
