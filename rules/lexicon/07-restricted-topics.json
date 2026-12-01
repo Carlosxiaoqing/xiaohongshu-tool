@@ -1,0 +1,24 @@
+{
+  "category": "restricted-topic",
+  "name": "敏感题材信号",
+  "source": "《生成式人工智能服务管理暂行办法》、平台对境外服务使用教程、外区账号、虚拟商品交易、规避监管类内容的治理",
+  "level": "medium",
+  "reason": "属于平台限流题材的信号词。这类笔记往往没有违规通知，但几乎不给推荐，单靠替换措辞通常解决不了",
+  "suggest": [],
+  "fixable": false,
+  "entries": [
+    { "term": "科学上网", "variants": ["翻墙", "梯子", "VPN", "vpn", "魔法上网", "挂代理", "节点订阅"], "level": "high", "reason": "翻墙工具和教程属于禁止内容" },
+    { "term": "外区账号", "variants": ["外区ID", "外区Apple ID", "外区AppleID", "美区Apple ID", "美区AppleID", "美区ID", "美区账号", "港区ID", "日区ID"], "level": "high", "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖" },
+    { "term": "漂亮国", "variants": ["美丽国", "灯塔国", "漂亮区", "美丽区", "漂亮AppleID", "漂亮ID"], "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险", "fixable":true, "suggest": ["美国"] },
+    { "term": "礼品卡", "variants": ["充值卡", "gift card", "giftcard"], "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联" },
+    { "term": "ChatGPT", "variants": ["chatgpt", "GPT Plus", "GPTPlus", "ChatGPT Plus", "OpenAI"], "level": "medium", "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材" },
+    { "term": "Gemini", "variants": ["Claude Pro", "Midjourney订阅"], "level": "low", "reason": "境外生成式 AI 服务，开通、订阅教程属于限流题材" },
+    { "term": "免税州", "variants": ["免消费税州", "免税地址"], "reason": "引导填写免税州地址容易被认为在教用户填写虚假信息、规避税费" },
+    { "term": "虚拟信用卡", "variants": ["虚拟卡", "海外虚拟卡", "U卡"], "level": "high", "reason": "虚拟信用卡开卡、充值属于金融违规风险内容" },
+    { "term": "账号出售", "variants": ["卖号", "成品号", "共享账号", "合租账号", "账号拼车"], "level": "high", "reason": "账号买卖、共享属于平台禁止的虚拟商品交易" }
+  ],
+  "patterns": [
+    { "id": "currency-emoji", "label": "用符号代替货币", "regex": "[0-9]+(\\.[0-9]+)?\\s*(🔪|🔫|💲|刀乐)", "level": "low", "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全", "suggest": ["美元"], "fixable":true },
+    { "id": "currency-dao", "label": "用“刀”代替美元", "regex": "[0-9]+(\\.[0-9]+)?刀(?![\\u4e00-\\u9fff])", "level": "low", "fixable":true, "reason": "“刀”是美元的俚语替代，在外区充值语境下会叠加规避审核的嫌疑", "suggest": ["美元"] }
+  ]
+}

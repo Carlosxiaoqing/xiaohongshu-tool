@@ -52,7 +52,18 @@ export function renderReviewPrompt(note, ruleHits) {
   };
 }
 
-export function renderRewritePrompt(note, issues, falsePositives = [], feedback = '') {
+function describeTopic(topic) {
+  if (!topic || topic.level === 'none' || !topic.level) return '（题材本身没有明显风险）';
+  return [
+    `题材：${topic.topic}（风险：${LEVEL_LABEL[topic.level] || topic.level}）`,
+    `原因：${topic.reason}`,
+    topic.fixable ? '' : '注意：这个风险来自题材本身，改措辞无法完全解决。请只处理措辞层面的问题，不要改变事实，也不要用暗语绕过。',
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+export function renderRewritePrompt(note, issues, falsePositives = [], feedback = '', topic = null) {
   const lines = issues.map((i) => {
     const sug = i.suggest && i.suggest.length ? `；参考改法：${i.suggest.map((s) => (s === '' ? '删除' : s)).join(' / ')}` : '';
     return `- [${i.id}][${LEVEL_LABEL[i.level]}][${FIELD_LABEL[i.field]}] 「${i.text}」 ${i.category}：${i.reason}${sug}`;
@@ -68,6 +79,7 @@ export function renderRewritePrompt(note, issues, falsePositives = [], feedback 
       title: note.title || '（无标题）',
       body: note.body || '',
       issues: lines.join('\n') || '（无）',
+      topic: describeTopic(topic),
       feedback,
     }),
   };
@@ -142,7 +154,17 @@ export function parseReview(raw, note, ruleHits) {
   }
 
   const overall = obj.overall || {};
+  const t = obj.topic_risk || {};
+  const topicLevel = ['high', 'medium', 'low', 'none'].includes(t.level) ? t.level : 'none';
+  const topic = {
+    level: topicLevel,
+    topic: t.topic || '',
+    reason: t.reason || '',
+    fixable: topicLevel === 'none' ? true : t.fixable_by_rewording !== false,
+    advice: t.advice || '',
+  };
   return {
+    topic,
     ruleResults,
     semantic,
     overall: {
@@ -225,11 +247,14 @@ export async function runPipeline(note, { engine, model, maxRewrites = 3, onStep
     let feedback = '';
     for (let attempt = 1; attempt <= maxRewrites; attempt++) {
       onStep('rewrite', `③ AI 合规改写（第 ${attempt} 次）`);
-      const prompt = renderRewritePrompt(note, issues, falsePositives, feedback);
+      const prompt = renderRewritePrompt(note, issues, falsePositives, feedback, review.topic);
       const { parsed: rewrite, raw } = await callAndParse(model, prompt, parseRewrite);
       onStep('recheck', '④ 规则复查改写结果');
       const recheck = engine.check(rewrite);
-      const remaining = recheck.hits.filter((h) => h.level !== 'low' && !fpKeys.has(`${h.term}|${h.text}`));
+      const leftover = recheck.hits.filter((h) => h.level !== 'low' && !fpKeys.has(`${h.term}|${h.text}`));
+      // 题材信号词（fixable=false）改措辞消除不了，不参与重写循环，单独报告
+      const remaining = leftover.filter((h) => h.fixable !== false);
+      result.topicSignals = leftover.filter((h) => h.fixable === false);
       const formatIssues = recheck.format.filter((f) => f.level === 'high');
       Object.assign(result, { rewrite, recheck, remaining, formatIssues, attempts: attempt });
       result.raw[`rewrite${attempt}`] = raw;

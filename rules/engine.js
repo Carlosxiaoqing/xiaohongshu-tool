@@ -38,6 +38,7 @@ export function createEngine(lexicons, options = {}) {
         level: entry.level || base.level,
         reason: entry.reason || base.reason,
         suggest: entry.suggest || base.suggest,
+        fixable: entry.fixable ?? lex.fixable ?? true,
       };
       if (ignore.has(normalizeTerm(entry.term))) continue;
       const forms = [{ form: entry.term, isVariant: false }].concat(
@@ -70,6 +71,7 @@ export function createEngine(lexicons, options = {}) {
         level: p.level || base.level,
         reason: p.reason || base.reason,
         suggest: p.suggest || base.suggest,
+        fixable: p.fixable ?? lex.fixable ?? true,
         re: new RegExp(p.regex, 'gu' + (p.flags || '')),
         compact: !!p.compact,
         except: (p.except || []).map((e) => new RegExp(e, 'u')),
@@ -116,6 +118,7 @@ export function createEngine(lexicons, options = {}) {
       text: original.slice(range.start, range.end),
       start: range.start,
       end: range.end,
+      fixable: rule.fixable, // false = 题材信号，改措辞解决不了
       variantType, // null | 'homophone'(谐音/拼音/缩写) | 'separator'(插入符号拆字) | 'pattern'(正则)
       reason: rule.reason,
       suggest: rule.suggest,

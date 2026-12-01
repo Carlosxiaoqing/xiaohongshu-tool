@@ -1,0 +1,1660 @@
+{
+  "note": {
+    "title": "",
+    "body": "今天分享一个用漂亮区 Apple ID＋礼品订阅 ChatGPT Plus 时遇到的小坑，希望能帮大家少走弯路！\n事情是这样的\n\n我给漂亮 Apple ID 充值了20🔪礼品卡，准备开通 ChatGPT Plus，订阅是19.99🔪/月。\n\n本以为刚刚好，结果付款时系统一直提示：\n❌ 商店余额不足\n❌ 必须提供付款信息才能继续购买\n\n我反复确认了好几次，账户里明明有20🔪，礼品卡也已经成功到账，为什么19.99🔪的东西还买不了？\n\n🔍 后来才发现，问题可能出在账单地址！\n\n漂亮国不同州的消费税政策是不一样的。如果你的 Apple ID 账单地址所在地区需要收取消费税，那么实际支付金额就可能高于页面显示的订阅价格。\n\n以8%～10%的税率为例：\n▪️ Plus订阅价格：19.99🔪\n▪️ Apple ID余额：20🔪\n▪️ 额外消费税：约1.60～2🔪\n▪️ 实际支付金额：约21.59～21.99🔪\n\n这也就解释了为什么明明充值了20刀，系统却提示余额不足，还要求绑定付款方式。\n\n💡 解决方法：检查账单地址\n\n如果你的真实账单地址位于免征一般消费税的州，但之前填写有误，可以按照以下步骤修改：\n① 打开 App Store\n② 点击右上角个人头像（图3）\n③ 点击自己的 Apple 账户（图4）\n④ 找到「账单寄送地址」（图5）\n⑤ 编辑并核对街道、城市、州及邮政编码（图6），可以问AI要一个相关地址。（图7、图8）\n⑥ 点击右上角保存\n⑦ 重新进入 ChatGPT App，尝试订阅\n\n如果你的实际账单地址需要缴税，则需要补足含税金额。\n\n具体税费以实际结算页面为准，账单信息也要如实填写。\n\n❤️ 最后总结\n\n如果你也是通过漂亮区 Apple ID＋礼品卡订阅 ChatGPT Plus，明明余额充足却提示余额不足，别急着重复充值！\n\n先检查一下账单地址和消费税，再排查是否存在历史欠款或付款方式验证问题。\n\n分享这个容易被忽略的小细节，希望能帮到正在开通 Plus 的小伙伴！"
+  },
+  "rules": {
+    "summary": {
+      "risk": "medium",
+      "counts": {
+        "high": 0,
+        "medium": 11,
+        "low": 10
+      },
+      "byCategory": {
+        "敏感题材信号": 20
+      }
+    },
+    "hits": [
+      {
+        "id": "R1",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮区",
+        "text": "漂亮区",
+        "start": 7,
+        "end": 10,
+        "fixable": true,
+        "variantType": "homophone",
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 1,
+        "col": 8,
+        "context": "今天分享一个用【漂亮区】 Apple ID＋礼品…"
+      },
+      {
+        "id": "R2",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 25,
+        "end": 37,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 1,
+        "col": 26,
+        "context": "…ple ID＋礼品订阅 【ChatGPT Plus】 时遇到的小坑，希望能帮…"
+      },
+      {
+        "id": "R3",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮AppleID",
+        "text": "漂亮 Apple ID",
+        "start": 67,
+        "end": 78,
+        "fixable": true,
+        "variantType": "separator",
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 4,
+        "col": 3,
+        "context": "…！⏎事情是这样的⏎⏎我给【漂亮 Apple ID】 充值了20🔪礼品卡，…"
+      },
+      {
+        "id": "R4",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "20🔪",
+        "start": 82,
+        "end": 86,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 4,
+        "col": 18,
+        "context": "…Apple ID 充值了【20🔪】礼品卡，准备开通 Cha…"
+      },
+      {
+        "id": "R5",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 86,
+        "end": 89,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 4,
+        "col": 21,
+        "context": "…e ID 充值了20🔪【礼品卡】，准备开通 ChatGP…"
+      },
+      {
+        "id": "R6",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 95,
+        "end": 107,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 4,
+        "col": 30,
+        "context": "…0🔪礼品卡，准备开通 【ChatGPT Plus】，订阅是19.99🔪/…"
+      },
+      {
+        "id": "R7",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "19.99🔪",
+        "start": 111,
+        "end": 118,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 4,
+        "col": 46,
+        "context": "…GPT Plus，订阅是【19.99🔪】/月。⏎⏎本以为刚刚好，…"
+      },
+      {
+        "id": "R8",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "20🔪",
+        "start": 186,
+        "end": 190,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 10,
+        "col": 17,
+        "context": "…认了好几次，账户里明明有【20🔪】，礼品卡也已经成功到账，…"
+      },
+      {
+        "id": "R9",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 191,
+        "end": 194,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 10,
+        "col": 21,
+        "context": "…，账户里明明有20🔪，【礼品卡】也已经成功到账，为什么1…"
+      },
+      {
+        "id": "R10",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "19.99🔪",
+        "start": 205,
+        "end": 212,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 10,
+        "col": 35,
+        "context": "…卡也已经成功到账，为什么【19.99🔪】的东西还买不了？⏎⏎🔍…"
+      },
+      {
+        "id": "R11",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮国",
+        "text": "漂亮国",
+        "start": 244,
+        "end": 247,
+        "fixable": true,
+        "variantType": null,
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 14,
+        "col": 1,
+        "context": "…题可能出在账单地址！⏎⏎【漂亮国】不同州的消费税政策是不一…"
+      },
+      {
+        "id": "R12",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "19.99🔪",
+        "start": 343,
+        "end": 350,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 17,
+        "col": 13,
+        "context": "…▪️ Plus订阅价格：【19.99🔪】⏎▪️ Apple ID…"
+      },
+      {
+        "id": "R13",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "20🔪",
+        "start": 365,
+        "end": 369,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 18,
+        "col": 15,
+        "context": "… Apple ID余额：【20🔪】⏎▪️ 额外消费税：约1…"
+      },
+      {
+        "id": "R14",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "2🔪",
+        "start": 385,
+        "end": 388,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 19,
+        "col": 16,
+        "context": "…额外消费税：约1.60～【2🔪】⏎▪️ 实际支付金额：约…"
+      },
+      {
+        "id": "R15",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "21.99🔪",
+        "start": 406,
+        "end": 413,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 20,
+        "col": 18,
+        "context": "…支付金额：约21.59～【21.99🔪】⏎⏎这也就解释了为什么明…"
+      },
+      {
+        "id": "R16",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用“刀”代替美元",
+        "text": "20刀",
+        "start": 429,
+        "end": 432,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "“刀”是美元的俚语替代，在外区充值语境下会叠加规避审核的嫌疑",
+        "suggest": [
+          "美元"
+        ],
+        "line": 22,
+        "col": 15,
+        "context": "…就解释了为什么明明充值了【20刀】，系统却提示余额不足，还…"
+      },
+      {
+        "id": "R17",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT",
+        "text": "ChatGPT",
+        "start": 644,
+        "end": 651,
+        "fixable": false,
+        "variantType": null,
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 33,
+        "col": 8,
+        "context": "…上角保存⏎⑦ 重新进入 【ChatGPT】 App，尝试订阅⏎⏎如…"
+      },
+      {
+        "id": "R18",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮区",
+        "text": "漂亮区",
+        "start": 732,
+        "end": 735,
+        "fixable": true,
+        "variantType": "homophone",
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 41,
+        "col": 8,
+        "context": "…后总结⏎⏎如果你也是通过【漂亮区】 Apple ID＋礼品…"
+      },
+      {
+        "id": "R19",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 745,
+        "end": 748,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 41,
+        "col": 21,
+        "context": "…亮区 Apple ID＋【礼品卡】订阅 ChatGPT P…"
+      },
+      {
+        "id": "R20",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 751,
+        "end": 763,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 41,
+        "col": 27,
+        "context": "…le ID＋礼品卡订阅 【ChatGPT Plus】，明明余额充足却提示余额…"
+      }
+    ],
+    "format": [
+      {
+        "level": "low",
+        "field": "title",
+        "message": "没有标题：有标题的笔记更容易获得推荐"
+      }
+    ],
+    "stats": {
+      "titleLength": 0,
+      "bodyLength": 849,
+      "hashtags": 0
+    }
+  },
+  "review": {
+    "topic": {
+      "level": "high",
+      "topic": "用美区 Apple ID 和礼品卡订阅 ChatGPT Plus 的开通与排错教程",
+      "reason": "整篇是一份实操教程，同时涉及三类限流题材。第一，境外未备案的生成式 AI 服务（ChatGPT Plus）的订阅开通。第二，外区 Apple ID 的使用和礼品卡充值。第三，第⑤步“可以问AI要一个相关地址”，等于教人填写与本人无关的账单地址来规避消费税。平台对这类内容通常不发通知，直接不推荐。另外，文中用“漂亮国/漂亮区”“🔪”“刀”替代国名和美元，会被识别为刻意规避审核，进一步加重风险。",
+      "fixable": false,
+      "advice": "问题出在题材本身，把谐音和符号改回正式写法也解决不了，同时不建议换用别的暗语或拆字。可行方向有三个：一是改写国内已备案的大模型产品的使用体验或效率技巧；二是不涉及注册、充值、订阅流程，只分享 AI 工具的使用场景和提示词心得；三是如果想讲消费税知识，可以写成美国州消费税的科普，不要关联外区账号、礼品卡和 AI 订阅，也不要提供任何修改地址的操作步骤。"
+    },
+    "ruleResults": [
+      {
+        "id": "R1",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮区",
+        "text": "漂亮区",
+        "start": 7,
+        "end": 10,
+        "fixable": true,
+        "variantType": "homophone",
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 1,
+        "col": 8,
+        "context": "今天分享一个用【漂亮区】 Apple ID＋礼品…",
+        "verdict": "confirm",
+        "verdictReason": "“漂亮区”是用谐音替代美区，属于刻意规避审核的写法，而且出现在外区账号的教程语境中。"
+      },
+      {
+        "id": "R2",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 25,
+        "end": 37,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 1,
+        "col": 26,
+        "context": "…ple ID＋礼品订阅 【ChatGPT Plus】 时遇到的小坑，希望能帮…",
+        "verdict": "confirm",
+        "verdictReason": "这里提到 ChatGPT Plus 是为了讲订阅方法，属于境外 AI 订阅教程题材。"
+      },
+      {
+        "id": "R3",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮AppleID",
+        "text": "漂亮 Apple ID",
+        "start": 67,
+        "end": 78,
+        "fixable": true,
+        "variantType": "separator",
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 4,
+        "col": 3,
+        "context": "…！⏎事情是这样的⏎⏎我给【漂亮 Apple ID】 充值了20🔪礼品卡，…",
+        "verdict": "confirm",
+        "verdictReason": "“漂亮 Apple ID”是谐音替代美区账号，和外区账号充值相关。"
+      },
+      {
+        "id": "R4",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "20🔪",
+        "start": 82,
+        "end": 86,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 4,
+        "col": 18,
+        "context": "…Apple ID 充值了【20🔪】礼品卡，准备开通 Cha…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元是典型的规避写法，又出现在外区充值语境中。"
+      },
+      {
+        "id": "R5",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 86,
+        "end": 89,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 4,
+        "col": 21,
+        "context": "…e ID 充值了20🔪【礼品卡】，准备开通 ChatGP…",
+        "verdict": "confirm",
+        "verdictReason": "这里的礼品卡用于给外区账号充值，属于限流题材信号。"
+      },
+      {
+        "id": "R6",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 95,
+        "end": 107,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 4,
+        "col": 30,
+        "context": "…0🔪礼品卡，准备开通 【ChatGPT Plus】，订阅是19.99🔪/…",
+        "verdict": "confirm",
+        "verdictReason": "“准备开通 ChatGPT Plus”是明确的开通订阅场景。"
+      },
+      {
+        "id": "R7",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "19.99🔪",
+        "start": 111,
+        "end": 118,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 4,
+        "col": 46,
+        "context": "…GPT Plus，订阅是【19.99🔪】/月。⏎⏎本以为刚刚好，…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元标注订阅价格，属于规避写法。"
+      },
+      {
+        "id": "R8",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "20🔪",
+        "start": 186,
+        "end": 190,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 10,
+        "col": 17,
+        "context": "…认了好几次，账户里明明有【20🔪】，礼品卡也已经成功到账，…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元标注账户余额，属于规避写法。"
+      },
+      {
+        "id": "R9",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 191,
+        "end": 194,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 10,
+        "col": 21,
+        "context": "…，账户里明明有20🔪，【礼品卡】也已经成功到账，为什么1…",
+        "verdict": "confirm",
+        "verdictReason": "礼品卡到账用于外区账号消费，是题材信号。"
+      },
+      {
+        "id": "R10",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "19.99🔪",
+        "start": 205,
+        "end": 212,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 10,
+        "col": 35,
+        "context": "…卡也已经成功到账，为什么【19.99🔪】的东西还买不了？⏎⏎🔍…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元，属于规避写法。"
+      },
+      {
+        "id": "R11",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮国",
+        "text": "漂亮国",
+        "start": 244,
+        "end": 247,
+        "fixable": true,
+        "variantType": null,
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 14,
+        "col": 1,
+        "context": "…题可能出在账单地址！⏎⏎【漂亮国】不同州的消费税政策是不一…",
+        "verdict": "confirm",
+        "verdictReason": "直接用“漂亮国”指代美国，属于谐音规避。"
+      },
+      {
+        "id": "R12",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "19.99🔪",
+        "start": 343,
+        "end": 350,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 17,
+        "col": 13,
+        "context": "…▪️ Plus订阅价格：【19.99🔪】⏎▪️ Apple ID…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元，属于规避写法。"
+      },
+      {
+        "id": "R13",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "20🔪",
+        "start": 365,
+        "end": 369,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 18,
+        "col": 15,
+        "context": "… Apple ID余额：【20🔪】⏎▪️ 额外消费税：约1…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元，属于规避写法。"
+      },
+      {
+        "id": "R14",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "2🔪",
+        "start": 385,
+        "end": 388,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 19,
+        "col": 16,
+        "context": "…额外消费税：约1.60～【2🔪】⏎▪️ 实际支付金额：约…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元，属于规避写法。"
+      },
+      {
+        "id": "R15",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用符号代替货币",
+        "text": "21.99🔪",
+        "start": 406,
+        "end": 413,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+        "suggest": [
+          "美元"
+        ],
+        "line": 20,
+        "col": 18,
+        "context": "…支付金额：约21.59～【21.99🔪】⏎⏎这也就解释了为什么明…",
+        "verdict": "confirm",
+        "verdictReason": "用🔪代替美元，属于规避写法。"
+      },
+      {
+        "id": "R16",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "low",
+        "term": "用“刀”代替美元",
+        "text": "20刀",
+        "start": 429,
+        "end": 432,
+        "fixable": true,
+        "variantType": "pattern",
+        "reason": "“刀”是美元的俚语替代，在外区充值语境下会叠加规避审核的嫌疑",
+        "suggest": [
+          "美元"
+        ],
+        "line": 22,
+        "col": 15,
+        "context": "…就解释了为什么明明充值了【20刀】，系统却提示余额不足，还…",
+        "verdict": "confirm",
+        "verdictReason": "“刀”是美元的俚语替代，在外区充值语境下会叠加规避嫌疑。"
+      },
+      {
+        "id": "R17",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT",
+        "text": "ChatGPT",
+        "start": 644,
+        "end": 651,
+        "fixable": false,
+        "variantType": null,
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 33,
+        "col": 8,
+        "context": "…上角保存⏎⑦ 重新进入 【ChatGPT】 App，尝试订阅⏎⏎如…",
+        "verdict": "confirm",
+        "verdictReason": "“重新进入 ChatGPT App，尝试订阅”是教程操作步骤的一部分。"
+      },
+      {
+        "id": "R18",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "漂亮国",
+        "matched": "漂亮区",
+        "text": "漂亮区",
+        "start": 732,
+        "end": 735,
+        "fixable": true,
+        "variantType": "homophone",
+        "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+        "suggest": [
+          "美国"
+        ],
+        "line": 41,
+        "col": 8,
+        "context": "…后总结⏎⏎如果你也是通过【漂亮区】 Apple ID＋礼品…",
+        "verdict": "confirm",
+        "verdictReason": "“漂亮区”是谐音替代美区，用在总结段再次强调这一路径。"
+      },
+      {
+        "id": "R19",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 745,
+        "end": 748,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 41,
+        "col": 21,
+        "context": "…亮区 Apple ID＋【礼品卡】订阅 ChatGPT P…",
+        "verdict": "confirm",
+        "verdictReason": "这里的礼品卡是外区账号订阅境外 AI 服务的支付方式。"
+      },
+      {
+        "id": "R20",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 751,
+        "end": 763,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 41,
+        "col": 27,
+        "context": "…le ID＋礼品卡订阅 【ChatGPT Plus】，明明余额充足却提示余额…",
+        "verdict": "confirm",
+        "verdictReason": "总结段再次指向 ChatGPT Plus 的订阅开通。"
+      }
+    ],
+    "semantic": [
+      {
+        "id": "S1",
+        "field": "body",
+        "text": "可以问AI要一个相关地址",
+        "start": 606,
+        "end": 618,
+        "located": true,
+        "category": "高风险领域",
+        "level": "high",
+        "reason": "这句话实际上是让读者用 AI 生成一个免税州的地址，填作账单地址。这属于教人填写虚假地址来规避税费和风控，尽管后文写了“账单信息也要如实填写”，也抵消不了这一步的指引。",
+        "suggest": [
+          ""
+        ]
+      },
+      {
+        "id": "S2",
+        "field": "body",
+        "text": "如果你的真实账单地址位于免征一般消费税的州，但之前填写有误，可以按照以下步骤修改",
+        "start": 471,
+        "end": 511,
+        "located": true,
+        "category": "其他",
+        "level": "high",
+        "reason": "这句以“填写有误”为说辞，配合后面的分步操作和“问AI要地址”，整体构成修改账单地址、规避消费税的教程，表面的合规措辞很容易被识别为掩饰。",
+        "suggest": [
+          ""
+        ]
+      },
+      {
+        "id": "S3",
+        "field": "body",
+        "text": "希望能帮到正在开通 Plus 的小伙伴",
+        "start": 839,
+        "end": 858,
+        "located": true,
+        "category": "其他",
+        "level": "low",
+        "reason": "结尾再次点明面向“开通 Plus”的读者，强化了教程定性。",
+        "suggest": [
+          ""
+        ]
+      }
+    ],
+    "overall": {
+      "risk": "high",
+      "summary": "这篇笔记的题材本身就是境外 AI 服务配合外区 Apple ID 和礼品卡的订阅教程，还包含“问AI要一个地址”来规避消费税的指引，大概率会被直接限流，浏览量可能接近 0。全文大量使用“漂亮国”“🔪”“刀”等替代写法，又会被识别为刻意规避审核。改措辞解决不了问题，建议整体更换题材或角度，并删除所有涉及修改或伪造账单地址的内容。"
+    }
+  },
+  "issues": [
+    {
+      "id": "R1",
+      "field": "body",
+      "text": "漂亮区",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+      "suggest": [
+        "美国"
+      ]
+    },
+    {
+      "id": "R2",
+      "field": "body",
+      "text": "ChatGPT Plus",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": []
+    },
+    {
+      "id": "R3",
+      "field": "body",
+      "text": "漂亮 Apple ID",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+      "suggest": [
+        "美国"
+      ]
+    },
+    {
+      "id": "R4",
+      "field": "body",
+      "text": "20🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R5",
+      "field": "body",
+      "text": "礼品卡",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+      "suggest": []
+    },
+    {
+      "id": "R6",
+      "field": "body",
+      "text": "ChatGPT Plus",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": []
+    },
+    {
+      "id": "R7",
+      "field": "body",
+      "text": "19.99🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R8",
+      "field": "body",
+      "text": "20🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R9",
+      "field": "body",
+      "text": "礼品卡",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+      "suggest": []
+    },
+    {
+      "id": "R10",
+      "field": "body",
+      "text": "19.99🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R11",
+      "field": "body",
+      "text": "漂亮国",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+      "suggest": [
+        "美国"
+      ]
+    },
+    {
+      "id": "R12",
+      "field": "body",
+      "text": "19.99🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R13",
+      "field": "body",
+      "text": "20🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R14",
+      "field": "body",
+      "text": "2🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R15",
+      "field": "body",
+      "text": "21.99🔪",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "用🔪等符号代替“美元”是常见的规避写法，会让审核把整篇当成刻意规避处理，直接写“美元”反而更安全",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R16",
+      "field": "body",
+      "text": "20刀",
+      "level": "low",
+      "category": "敏感题材信号",
+      "reason": "“刀”是美元的俚语替代，在外区充值语境下会叠加规避审核的嫌疑",
+      "suggest": [
+        "美元"
+      ]
+    },
+    {
+      "id": "R17",
+      "field": "body",
+      "text": "ChatGPT",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": []
+    },
+    {
+      "id": "R18",
+      "field": "body",
+      "text": "漂亮区",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "用谐音代替国名会被识别为刻意规避审核，反而增加风险",
+      "suggest": [
+        "美国"
+      ]
+    },
+    {
+      "id": "R19",
+      "field": "body",
+      "text": "礼品卡",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+      "suggest": []
+    },
+    {
+      "id": "R20",
+      "field": "body",
+      "text": "ChatGPT Plus",
+      "level": "medium",
+      "category": "敏感题材信号",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": []
+    },
+    {
+      "id": "S1",
+      "field": "body",
+      "text": "可以问AI要一个相关地址",
+      "start": 606,
+      "end": 618,
+      "located": true,
+      "category": "高风险领域",
+      "level": "high",
+      "reason": "这句话实际上是让读者用 AI 生成一个免税州的地址，填作账单地址。这属于教人填写虚假地址来规避税费和风控，尽管后文写了“账单信息也要如实填写”，也抵消不了这一步的指引。",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "S2",
+      "field": "body",
+      "text": "如果你的真实账单地址位于免征一般消费税的州，但之前填写有误，可以按照以下步骤修改",
+      "start": 471,
+      "end": 511,
+      "located": true,
+      "category": "其他",
+      "level": "high",
+      "reason": "这句以“填写有误”为说辞，配合后面的分步操作和“问AI要地址”，整体构成修改账单地址、规避消费税的教程，表面的合规措辞很容易被识别为掩饰。",
+      "suggest": [
+        ""
+      ]
+    },
+    {
+      "id": "S3",
+      "field": "body",
+      "text": "希望能帮到正在开通 Plus 的小伙伴",
+      "start": 839,
+      "end": 858,
+      "located": true,
+      "category": "其他",
+      "level": "low",
+      "reason": "结尾再次点明面向“开通 Plus”的读者，强化了教程定性。",
+      "suggest": [
+        ""
+      ]
+    }
+  ],
+  "rewrite": {
+    "title": "",
+    "body": "今天分享一个用美区 Apple ID＋礼品订阅 ChatGPT Plus 时遇到的小坑，希望能帮大家少走弯路！\n事情是这样的\n\n我给美区 Apple ID 充值了20美元礼品卡，准备开通 ChatGPT Plus，订阅是19.99美元/月。\n\n本以为刚刚好，结果付款时系统一直提示：\n❌ 商店余额不足\n❌ 必须提供付款信息才能继续购买\n\n我反复确认了好几次，账户里明明有20美元，礼品卡也已经成功到账，为什么19.99美元的东西还买不了？\n\n🔍 后来才发现，问题可能出在账单地址！\n\n美国不同州的消费税政策是不一样的。如果你的 Apple ID 账单地址所在地区需要收取消费税，那么实际支付金额就可能高于页面显示的订阅价格。\n\n以8%～10%的税率为例：\n▪️ Plus订阅价格：19.99美元\n▪️ Apple ID余额：20美元\n▪️ 额外消费税：约1.60～2美元\n▪️ 实际支付金额：约21.59～21.99美元\n\n这也就解释了为什么明明充值了20美元，系统却提示余额不足，还要求绑定付款方式。\n\n💡 解决方法：检查账单地址\n\n① 打开 App Store\n② 点击右上角个人头像（图3）\n③ 点击自己的 Apple 账户（图4）\n④ 找到「账单寄送地址」（图5）\n⑤ 核对街道、城市、州及邮政编码（图6）\n⑥ 点击右上角保存\n⑦ 重新进入 ChatGPT App，尝试订阅\n\n如果你的实际账单地址需要缴税，则需要补足含税金额。\n\n具体税费以实际结算页面为准，账单信息也要如实填写。\n\n❤️ 最后总结\n\n如果你也是通过美区 Apple ID＋礼品卡订阅 ChatGPT Plus，明明余额充足却提示余额不足，别急着重复充值！\n\n先检查一下账单地址和消费税，再排查是否存在历史欠款或付款方式验证问题。\n\n分享这个容易被忽略的小细节，希望能帮到大家！",
+    "changes": [
+      {
+        "field": "body",
+        "before": "用漂亮区 Apple ID＋礼品订阅",
+        "after": "用美区 Apple ID＋礼品订阅",
+        "reason": "R1：谐音代替国名会被识别为刻意规避审核，改为规范写法"
+      },
+      {
+        "field": "body",
+        "before": "我给漂亮 Apple ID 充值了20🔪礼品卡，准备开通 ChatGPT Plus，订阅是19.99🔪/月。",
+        "after": "我给美区 Apple ID 充值了20美元礼品卡，准备开通 ChatGPT Plus，订阅是19.99美元/月。",
+        "reason": "R3/R4/R7：谐音国名和🔪符号属于规避写法，改为“美区”“美元”"
+      },
+      {
+        "field": "body",
+        "before": "账户里明明有20🔪，礼品卡也已经成功到账，为什么19.99🔪的东西还买不了？",
+        "after": "账户里明明有20美元，礼品卡也已经成功到账，为什么19.99美元的东西还买不了？",
+        "reason": "R8/R10：🔪代替美元属于规避写法，改为“美元”"
+      },
+      {
+        "field": "body",
+        "before": "漂亮国不同州的消费税政策",
+        "after": "美国不同州的消费税政策",
+        "reason": "R11：谐音国名改为规范写法"
+      },
+      {
+        "field": "body",
+        "before": "▪️ Plus订阅价格：19.99🔪\n▪️ Apple ID余额：20🔪\n▪️ 额外消费税：约1.60～2🔪\n▪️ 实际支付金额：约21.59～21.99🔪",
+        "after": "▪️ Plus订阅价格：19.99美元\n▪️ Apple ID余额：20美元\n▪️ 额外消费税：约1.60～2美元\n▪️ 实际支付金额：约21.59～21.99美元",
+        "reason": "R12/R13/R14/R15：🔪代替美元属于规避写法，统一改为“美元”"
+      },
+      {
+        "field": "body",
+        "before": "明明充值了20刀",
+        "after": "明明充值了20美元",
+        "reason": "R16：“刀”是美元的俚语替代，改为规范写法"
+      },
+      {
+        "field": "body",
+        "before": "如果你的真实账单地址位于免征一般消费税的州，但之前填写有误，可以按照以下步骤修改：\n",
+        "after": "",
+        "reason": "S2：这句与后续步骤一起构成修改账单地址、规避消费税的指引，按要求删除。小标题“检查账单地址”可以直接接后面的步骤"
+      },
+      {
+        "field": "body",
+        "before": "⑤ 编辑并核对街道、城市、州及邮政编码（图6），可以问AI要一个相关地址。（图7、图8）",
+        "after": "⑤ 核对街道、城市、州及邮政编码（图6）",
+        "reason": "S1：“问AI要一个相关地址”等于教人填写与本人无关的地址来规避税费，删除。对应配图（图7、图8）的引用一并删除，“编辑”改为“核对”，与“检查”的定位保持一致"
+      },
+      {
+        "field": "body",
+        "before": "如果你也是通过漂亮区 Apple ID＋礼品卡",
+        "after": "如果你也是通过美区 Apple ID＋礼品卡",
+        "reason": "R18：谐音国名改为规范写法"
+      },
+      {
+        "field": "body",
+        "before": "希望能帮到正在开通 Plus 的小伙伴！",
+        "after": "希望能帮到大家！",
+        "reason": "S3：结尾再次点明面向开通 Plus 的读者，强化了教程定性，改为不针对特定人群的自然收尾"
+      }
+    ]
+  },
+  "recheck": {
+    "summary": {
+      "risk": "high",
+      "counts": {
+        "high": 3,
+        "medium": 7,
+        "low": 1
+      },
+      "byCategory": {
+        "敏感题材信号": 10
+      }
+    },
+    "hits": [
+      {
+        "id": "R1",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "high",
+        "term": "外区账号",
+        "matched": "美区AppleID",
+        "text": "美区 Apple ID",
+        "start": 7,
+        "end": 18,
+        "fixable": false,
+        "variantType": "separator",
+        "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖",
+        "suggest": [],
+        "line": 1,
+        "col": 8,
+        "context": "今天分享一个用【美区 Apple ID】＋礼品订阅 ChatGP…"
+      },
+      {
+        "id": "R2",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 24,
+        "end": 36,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 1,
+        "col": 25,
+        "context": "…ple ID＋礼品订阅 【ChatGPT Plus】 时遇到的小坑，希望能帮…"
+      },
+      {
+        "id": "R3",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "high",
+        "term": "外区账号",
+        "matched": "美区AppleID",
+        "text": "美区 Apple ID",
+        "start": 66,
+        "end": 77,
+        "fixable": false,
+        "variantType": "separator",
+        "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖",
+        "suggest": [],
+        "line": 4,
+        "col": 3,
+        "context": "…！⏎事情是这样的⏎⏎我给【美区 Apple ID】 充值了20美元礼品卡，…"
+      },
+      {
+        "id": "R4",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 85,
+        "end": 88,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 4,
+        "col": 22,
+        "context": "…e ID 充值了20美元【礼品卡】，准备开通 ChatGP…"
+      },
+      {
+        "id": "R5",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 94,
+        "end": 106,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 4,
+        "col": 31,
+        "context": "…0美元礼品卡，准备开通 【ChatGPT Plus】，订阅是19.99美元/…"
+      },
+      {
+        "id": "R6",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 190,
+        "end": 193,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 10,
+        "col": 22,
+        "context": "…，账户里明明有20美元，【礼品卡】也已经成功到账，为什么1…"
+      },
+      {
+        "id": "R7",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT",
+        "text": "ChatGPT",
+        "start": 577,
+        "end": 584,
+        "fixable": false,
+        "variantType": null,
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 32,
+        "col": 8,
+        "context": "…上角保存⏎⑦ 重新进入 【ChatGPT】 App，尝试订阅⏎⏎如…"
+      },
+      {
+        "id": "R8",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "high",
+        "term": "外区账号",
+        "matched": "美区AppleID",
+        "text": "美区 Apple ID",
+        "start": 665,
+        "end": 676,
+        "fixable": false,
+        "variantType": "separator",
+        "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖",
+        "suggest": [],
+        "line": 40,
+        "col": 8,
+        "context": "…后总结⏎⏎如果你也是通过【美区 Apple ID】＋礼品卡订阅 ChatG…"
+      },
+      {
+        "id": "R9",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "礼品卡",
+        "matched": "礼品卡",
+        "text": "礼品卡",
+        "start": 677,
+        "end": 680,
+        "fixable": false,
+        "variantType": null,
+        "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+        "suggest": [],
+        "line": 40,
+        "col": 20,
+        "context": "…美区 Apple ID＋【礼品卡】订阅 ChatGPT P…"
+      },
+      {
+        "id": "R10",
+        "field": "body",
+        "category": "restricted-topic",
+        "categoryName": "敏感题材信号",
+        "level": "medium",
+        "term": "ChatGPT",
+        "matched": "ChatGPT Plus",
+        "text": "ChatGPT Plus",
+        "start": 683,
+        "end": 695,
+        "fixable": false,
+        "variantType": "homophone",
+        "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+        "suggest": [],
+        "line": 40,
+        "col": 26,
+        "context": "…le ID＋礼品卡订阅 【ChatGPT Plus】，明明余额充足却提示余额…"
+      }
+    ],
+    "format": [
+      {
+        "level": "low",
+        "field": "title",
+        "message": "没有标题：有标题的笔记更容易获得推荐"
+      }
+    ],
+    "stats": {
+      "titleLength": 0,
+      "bodyLength": 777,
+      "hashtags": 0
+    }
+  },
+  "remaining": [],
+  "attempts": 1,
+  "raw": {
+    "review": "{\"topic_risk\":{\"level\":\"high\",\"topic\":\"用美区 Apple ID 和礼品卡订阅 ChatGPT Plus 的开通与排错教程\",\"reason\":\"整篇是一份实操教程，同时涉及三类限流题材。第一，境外未备案的生成式 AI 服务（ChatGPT Plus）的订阅开通。第二，外区 Apple ID 的使用和礼品卡充值。第三，第⑤步“可以问AI要一个相关地址”，等于教人填写与本人无关的账单地址来规避消费税。平台对这类内容通常不发通知，直接不推荐。另外，文中用“漂亮国/漂亮区”“🔪”“刀”替代国名和美元，会被识别为刻意规避审核，进一步加重风险。\",\"fixable_by_rewording\":false,\"advice\":\"问题出在题材本身，把谐音和符号改回正式写法也解决不了，同时不建议换用别的暗语或拆字。可行方向有三个：一是改写国内已备案的大模型产品的使用体验或效率技巧；二是不涉及注册、充值、订阅流程，只分享 AI 工具的使用场景和提示词心得；三是如果想讲消费税知识，可以写成美国州消费税的科普，不要关联外区账号、礼品卡和 AI 订阅，也不要提供任何修改地址的操作步骤。\"},\"rule_reviews\":[{\"id\":\"R1\",\"verdict\":\"confirm\",\"reason\":\"“漂亮区”是用谐音替代美区，属于刻意规避审核的写法，而且出现在外区账号的教程语境中。\"},{\"id\":\"R2\",\"verdict\":\"confirm\",\"reason\":\"这里提到 ChatGPT Plus 是为了讲订阅方法，属于境外 AI 订阅教程题材。\"},{\"id\":\"R3\",\"verdict\":\"confirm\",\"reason\":\"“漂亮 Apple ID”是谐音替代美区账号，和外区账号充值相关。\"},{\"id\":\"R4\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元是典型的规避写法，又出现在外区充值语境中。\"},{\"id\":\"R5\",\"verdict\":\"confirm\",\"reason\":\"这里的礼品卡用于给外区账号充值，属于限流题材信号。\"},{\"id\":\"R6\",\"verdict\":\"confirm\",\"reason\":\"“准备开通 ChatGPT Plus”是明确的开通订阅场景。\"},{\"id\":\"R7\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元标注订阅价格，属于规避写法。\"},{\"id\":\"R8\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元标注账户余额，属于规避写法。\"},{\"id\":\"R9\",\"verdict\":\"confirm\",\"reason\":\"礼品卡到账用于外区账号消费，是题材信号。\"},{\"id\":\"R10\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元，属于规避写法。\"},{\"id\":\"R11\",\"verdict\":\"confirm\",\"reason\":\"直接用“漂亮国”指代美国，属于谐音规避。\"},{\"id\":\"R12\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元，属于规避写法。\"},{\"id\":\"R13\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元，属于规避写法。\"},{\"id\":\"R14\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元，属于规避写法。\"},{\"id\":\"R15\",\"verdict\":\"confirm\",\"reason\":\"用🔪代替美元，属于规避写法。\"},{\"id\":\"R16\",\"verdict\":\"confirm\",\"reason\":\"“刀”是美元的俚语替代，在外区充值语境下会叠加规避嫌疑。\"},{\"id\":\"R17\",\"verdict\":\"confirm\",\"reason\":\"“重新进入 ChatGPT App，尝试订阅”是教程操作步骤的一部分。\"},{\"id\":\"R18\",\"verdict\":\"confirm\",\"reason\":\"“漂亮区”是谐音替代美区，用在总结段再次强调这一路径。\"},{\"id\":\"R19\",\"verdict\":\"confirm\",\"reason\":\"这里的礼品卡是外区账号订阅境外 AI 服务的支付方式。\"},{\"id\":\"R20\",\"verdict\":\"confirm\",\"reason\":\"总结段再次指向 ChatGPT Plus 的订阅开通。\"}],\"semantic_risks\":[{\"field\":\"body\",\"quote\":\"可以问AI要一个相关地址\",\"category\":\"高风险领域\",\"level\":\"high\",\"reason\":\"这句话实际上是让读者用 AI 生成一个免税州的地址，填作账单地址。这属于教人填写虚假地址来规避税费和风控，尽管后文写了“账单信息也要如实填写”，也抵消不了这一步的指引。\",\"suggestion\":\"\"},{\"field\":\"body\",\"quote\":\"如果你的真实账单地址位于免征一般消费税的州，但之前填写有误，可以按照以下步骤修改\",\"category\":\"其他\",\"level\":\"high\",\"reason\":\"这句以“填写有误”为说辞，配合后面的分步操作和“问AI要地址”，整体构成修改账单地址、规避消费税的教程，表面的合规措辞很容易被识别为掩饰。\",\"suggestion\":\"\"},{\"field\":\"body\",\"quote\":\"希望能帮到正在开通 Plus 的小伙伴\",\"category\":\"其他\",\"level\":\"low\",\"reason\":\"结尾再次点明面向“开通 Plus”的读者，强化了教程定性。\",\"suggestion\":\"\"}],\"overall\":{\"risk\":\"high\",\"summary\":\"这篇笔记的题材本身就是境外 AI 服务配合外区 Apple ID 和礼品卡的订阅教程，还包含“问AI要一个地址”来规避消费税的指引，大概率会被直接限流，浏览量可能接近 0。全文大量使用“漂亮国”“🔪”“刀”等替代写法，又会被识别为刻意规避审核。改措辞解决不了问题，建议整体更换题材或角度，并删除所有涉及修改或伪造账单地址的内容。\"}}\n",
+    "rewrite1": "{\"title\":\"\",\"body\":\"今天分享一个用美区 Apple ID＋礼品订阅 ChatGPT Plus 时遇到的小坑，希望能帮大家少走弯路！\\n事情是这样的\\n\\n我给美区 Apple ID 充值了20美元礼品卡，准备开通 ChatGPT Plus，订阅是19.99美元/月。\\n\\n本以为刚刚好，结果付款时系统一直提示：\\n❌ 商店余额不足\\n❌ 必须提供付款信息才能继续购买\\n\\n我反复确认了好几次，账户里明明有20美元，礼品卡也已经成功到账，为什么19.99美元的东西还买不了？\\n\\n🔍 后来才发现，问题可能出在账单地址！\\n\\n美国不同州的消费税政策是不一样的。如果你的 Apple ID 账单地址所在地区需要收取消费税，那么实际支付金额就可能高于页面显示的订阅价格。\\n\\n以8%～10%的税率为例：\\n▪️ Plus订阅价格：19.99美元\\n▪️ Apple ID余额：20美元\\n▪️ 额外消费税：约1.60～2美元\\n▪️ 实际支付金额：约21.59～21.99美元\\n\\n这也就解释了为什么明明充值了20美元，系统却提示余额不足，还要求绑定付款方式。\\n\\n💡 解决方法：检查账单地址\\n\\n① 打开 App Store\\n② 点击右上角个人头像（图3）\\n③ 点击自己的 Apple 账户（图4）\\n④ 找到「账单寄送地址」（图5）\\n⑤ 核对街道、城市、州及邮政编码（图6）\\n⑥ 点击右上角保存\\n⑦ 重新进入 ChatGPT App，尝试订阅\\n\\n如果你的实际账单地址需要缴税，则需要补足含税金额。\\n\\n具体税费以实际结算页面为准，账单信息也要如实填写。\\n\\n❤️ 最后总结\\n\\n如果你也是通过美区 Apple ID＋礼品卡订阅 ChatGPT Plus，明明余额充足却提示余额不足，别急着重复充值！\\n\\n先检查一下账单地址和消费税，再排查是否存在历史欠款或付款方式验证问题。\\n\\n分享这个容易被忽略的小细节，希望能帮到大家！\",\"changes\":[{\"field\":\"body\",\"before\":\"用漂亮区 Apple ID＋礼品订阅\",\"after\":\"用美区 Apple ID＋礼品订阅\",\"reason\":\"R1：谐音代替国名会被识别为刻意规避审核，改为规范写法\"},{\"field\":\"body\",\"before\":\"我给漂亮 Apple ID 充值了20🔪礼品卡，准备开通 ChatGPT Plus，订阅是19.99🔪/月。\",\"after\":\"我给美区 Apple ID 充值了20美元礼品卡，准备开通 ChatGPT Plus，订阅是19.99美元/月。\",\"reason\":\"R3/R4/R7：谐音国名和🔪符号属于规避写法，改为“美区”“美元”\"},{\"field\":\"body\",\"before\":\"账户里明明有20🔪，礼品卡也已经成功到账，为什么19.99🔪的东西还买不了？\",\"after\":\"账户里明明有20美元，礼品卡也已经成功到账，为什么19.99美元的东西还买不了？\",\"reason\":\"R8/R10：🔪代替美元属于规避写法，改为“美元”\"},{\"field\":\"body\",\"before\":\"漂亮国不同州的消费税政策\",\"after\":\"美国不同州的消费税政策\",\"reason\":\"R11：谐音国名改为规范写法\"},{\"field\":\"body\",\"before\":\"▪️ Plus订阅价格：19.99🔪\\n▪️ Apple ID余额：20🔪\\n▪️ 额外消费税：约1.60～2🔪\\n▪️ 实际支付金额：约21.59～21.99🔪\",\"after\":\"▪️ Plus订阅价格：19.99美元\\n▪️ Apple ID余额：20美元\\n▪️ 额外消费税：约1.60～2美元\\n▪️ 实际支付金额：约21.59～21.99美元\",\"reason\":\"R12/R13/R14/R15：🔪代替美元属于规避写法，统一改为“美元”\"},{\"field\":\"body\",\"before\":\"明明充值了20刀\",\"after\":\"明明充值了20美元\",\"reason\":\"R16：“刀”是美元的俚语替代，改为规范写法\"},{\"field\":\"body\",\"before\":\"如果你的真实账单地址位于免征一般消费税的州，但之前填写有误，可以按照以下步骤修改：\\n\",\"after\":\"\",\"reason\":\"S2：这句与后续步骤一起构成修改账单地址、规避消费税的指引，按要求删除。小标题“检查账单地址”可以直接接后面的步骤\"},{\"field\":\"body\",\"before\":\"⑤ 编辑并核对街道、城市、州及邮政编码（图6），可以问AI要一个相关地址。（图7、图8）\",\"after\":\"⑤ 核对街道、城市、州及邮政编码（图6）\",\"reason\":\"S1：“问AI要一个相关地址”等于教人填写与本人无关的地址来规避税费，删除。对应配图（图7、图8）的引用一并删除，“编辑”改为“核对”，与“检查”的定位保持一致\"},{\"field\":\"body\",\"before\":\"如果你也是通过漂亮区 Apple ID＋礼品卡\",\"after\":\"如果你也是通过美区 Apple ID＋礼品卡\",\"reason\":\"R18：谐音国名改为规范写法\"},{\"field\":\"body\",\"before\":\"希望能帮到正在开通 Plus 的小伙伴！\",\"after\":\"希望能帮到大家！\",\"reason\":\"S3：结尾再次点明面向开通 Plus 的读者，强化了教程定性，改为不针对特定人群的自然收尾\"}]}\n"
+  },
+  "topicSignals": [
+    {
+      "id": "R1",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "high",
+      "term": "外区账号",
+      "matched": "美区AppleID",
+      "text": "美区 Apple ID",
+      "start": 7,
+      "end": 18,
+      "fixable": false,
+      "variantType": "separator",
+      "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖",
+      "suggest": [],
+      "line": 1,
+      "col": 8,
+      "context": "今天分享一个用【美区 Apple ID】＋礼品订阅 ChatGP…"
+    },
+    {
+      "id": "R2",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "ChatGPT",
+      "matched": "ChatGPT Plus",
+      "text": "ChatGPT Plus",
+      "start": 24,
+      "end": 36,
+      "fixable": false,
+      "variantType": "homophone",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": [],
+      "line": 1,
+      "col": 25,
+      "context": "…ple ID＋礼品订阅 【ChatGPT Plus】 时遇到的小坑，希望能帮…"
+    },
+    {
+      "id": "R3",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "high",
+      "term": "外区账号",
+      "matched": "美区AppleID",
+      "text": "美区 Apple ID",
+      "start": 66,
+      "end": 77,
+      "fixable": false,
+      "variantType": "separator",
+      "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖",
+      "suggest": [],
+      "line": 4,
+      "col": 3,
+      "context": "…！⏎事情是这样的⏎⏎我给【美区 Apple ID】 充值了20美元礼品卡，…"
+    },
+    {
+      "id": "R4",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "礼品卡",
+      "matched": "礼品卡",
+      "text": "礼品卡",
+      "start": 85,
+      "end": 88,
+      "fixable": false,
+      "variantType": null,
+      "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+      "suggest": [],
+      "line": 4,
+      "col": 22,
+      "context": "…e ID 充值了20美元【礼品卡】，准备开通 ChatGP…"
+    },
+    {
+      "id": "R5",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "ChatGPT",
+      "matched": "ChatGPT Plus",
+      "text": "ChatGPT Plus",
+      "start": 94,
+      "end": 106,
+      "fixable": false,
+      "variantType": "homophone",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": [],
+      "line": 4,
+      "col": 31,
+      "context": "…0美元礼品卡，准备开通 【ChatGPT Plus】，订阅是19.99美元/…"
+    },
+    {
+      "id": "R6",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "礼品卡",
+      "matched": "礼品卡",
+      "text": "礼品卡",
+      "start": 190,
+      "end": 193,
+      "fixable": false,
+      "variantType": null,
+      "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+      "suggest": [],
+      "line": 10,
+      "col": 22,
+      "context": "…，账户里明明有20美元，【礼品卡】也已经成功到账，为什么1…"
+    },
+    {
+      "id": "R7",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "ChatGPT",
+      "matched": "ChatGPT",
+      "text": "ChatGPT",
+      "start": 577,
+      "end": 584,
+      "fixable": false,
+      "variantType": null,
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": [],
+      "line": 32,
+      "col": 8,
+      "context": "…上角保存⏎⑦ 重新进入 【ChatGPT】 App，尝试订阅⏎⏎如…"
+    },
+    {
+      "id": "R8",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "high",
+      "term": "外区账号",
+      "matched": "美区AppleID",
+      "text": "美区 Apple ID",
+      "start": 665,
+      "end": 676,
+      "fixable": false,
+      "variantType": "separator",
+      "reason": "外区 Apple ID 注册、使用教程属于平台限流题材，常伴随账号买卖",
+      "suggest": [],
+      "line": 40,
+      "col": 8,
+      "context": "…后总结⏎⏎如果你也是通过【美区 Apple ID】＋礼品卡订阅 ChatG…"
+    },
+    {
+      "id": "R9",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "礼品卡",
+      "matched": "礼品卡",
+      "text": "礼品卡",
+      "start": 677,
+      "end": 680,
+      "fixable": false,
+      "variantType": null,
+      "reason": "外区礼品卡充值常与虚拟商品交易、外区账号关联",
+      "suggest": [],
+      "line": 40,
+      "col": 20,
+      "context": "…美区 Apple ID＋【礼品卡】订阅 ChatGPT P…"
+    },
+    {
+      "id": "R10",
+      "field": "body",
+      "category": "restricted-topic",
+      "categoryName": "敏感题材信号",
+      "level": "medium",
+      "term": "ChatGPT",
+      "matched": "ChatGPT Plus",
+      "text": "ChatGPT Plus",
+      "start": 683,
+      "end": 695,
+      "fixable": false,
+      "variantType": "homophone",
+      "reason": "境外未备案的生成式 AI 服务。普通讨论风险不高，但注册、订阅、开通教程属于限流题材",
+      "suggest": [],
+      "line": 40,
+      "col": 26,
+      "context": "…le ID＋礼品卡订阅 【ChatGPT Plus】，明明余额充足却提示余额…"
+    }
+  ],
+  "formatIssues": [],
+  "passed": true,
+  "elapsedMs": 50496
+}

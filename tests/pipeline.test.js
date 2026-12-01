@@ -95,3 +95,22 @@ test('模型输出格式错误时重试一次', async () => {
   assert.equal(model.calls.length, 2);
   assert.equal(r.passed, true);
 });
+
+test('题材信号词不会触发反复重写，单独报告', async () => {
+  const note = { title: '', body: '用漂亮国 Apple ID 订阅 ChatGPT Plus，充了20🔪礼品卡' };
+  const rules = engine.check(note);
+  const model = fakeModel([
+    JSON.stringify({
+      topic_risk: { level: 'high', topic: '境外 AI 订阅教程', reason: '限流题材', fixable_by_rewording: false, advice: '换题材' },
+      rule_reviews: rules.hits.map((h) => ({ id: h.id, verdict: 'confirm', reason: '' })),
+      semantic_risks: [],
+      overall: { risk: 'high', summary: '' },
+    }),
+    JSON.stringify({ title: '', body: '用美国 Apple ID 订阅 ChatGPT Plus，充了20美元礼品卡', changes: [] }),
+  ]);
+  const r = await runPipeline(note, { engine, model });
+  assert.equal(r.review.topic.fixable, false);
+  assert.equal(r.attempts, 1);
+  assert.equal(r.passed, true);
+  assert.ok(r.topicSignals.some((h) => h.term === 'ChatGPT'));
+});

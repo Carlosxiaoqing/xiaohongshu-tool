@@ -57,6 +57,17 @@ if (values.json) {
   console.log(formatPipelineReport(result));
 }
 
+// 同一个词、同一个原因的多处命中合并显示
+function group(items) {
+  const map = new Map();
+  for (const i of items) {
+    const key = `${i.field}|${i.text}|${i.category || i.categoryName}|${i.level}`;
+    if (!map.has(key)) map.set(key, { ...i, category: i.category || i.categoryName, items: [] });
+    map.get(key).items.push(i);
+  }
+  return [...map.values()];
+}
+
 function formatPipelineReport(r) {
   const ICON = { high: '🔴', medium: '🟡', low: '🔵' };
   const F = { title: '标题', body: '正文' };
@@ -65,6 +76,14 @@ function formatPipelineReport(r) {
   const fps = r.review.ruleResults.filter((h) => h.verdict === 'false_positive');
 
   L.push('═════════ 审核结论 ═════════');
+  const t = r.review.topic;
+  if (t && t.level !== 'none') {
+    L.push(`${ICON[t.level]} 题材风险（${LEVEL_LABEL[t.level]}）：${t.topic}`);
+    L.push(`   ${t.reason}`);
+    if (!t.fixable) L.push('   ⚠️ 这是题材本身的问题，只改措辞无法解决。下面的改写只处理了措辞层面的问题。');
+    if (t.advice) L.push(`   建议：${t.advice}`);
+    L.push('');
+  }
   if (r.review.overall.summary) L.push(r.review.overall.summary);
   L.push(`规则命中 ${r.rules.hits.length} 处（AI 确认 ${confirmed.length} · 判为误报 ${fps.length}）· AI 补充语义风险 ${r.review.semantic.length} 处`);
 
@@ -76,9 +95,10 @@ function formatPipelineReport(r) {
 
   if (r.issues.length) {
     L.push('', '—— 需要修改的问题 ——');
-    for (const i of r.issues) {
-      L.push(`${i.id} ${ICON[i.level]}${LEVEL_LABEL[i.level]} ${F[i.field]} 「${i.text}」 ${i.category}`);
-      L.push(`    ${i.reason}`);
+    for (const g of group(r.issues)) {
+      const times = g.items.length > 1 ? ` ×${g.items.length}` : '';
+      L.push(`${g.items.map((i) => i.id).join(',')} ${ICON[g.level]}${LEVEL_LABEL[g.level]} ${F[g.field]} 「${g.text}」${times} ${g.category}`);
+      L.push(`    ${g.reason}`);
     }
   }
   if (fps.length) {
@@ -97,14 +117,18 @@ function formatPipelineReport(r) {
       }
     }
     L.push('', '—— 规则复查 ——');
-    if (r.passed) L.push(`✅ 改写后未发现中高风险（共改写 ${r.attempts} 次）`);
+    if (r.passed && t && !t.fixable) L.push(`✅ 措辞层面已通过复查（共改写 ${r.attempts} 次）。⚠️ 题材风险仍然存在`);
+    else if (r.passed) L.push(`✅ 改写后未发现中高风险（共改写 ${r.attempts} 次）`);
     else {
       L.push(`⚠️ 改写 ${r.attempts} 次后仍有问题，需要人工处理：`);
-      for (const h of r.remaining) L.push(`  ${ICON[h.level]} ${F[h.field]} 「${h.text}」 ${h.categoryName}`);
+      for (const g of group(r.remaining)) L.push(`  ${ICON[g.level]} ${F[g.field]} 「${g.text}」${g.items.length > 1 ? ` ×${g.items.length}` : ''} ${g.category}`);
       for (const f of r.formatIssues || []) L.push(`  🔴 ${f.message}`);
     }
   } else {
     L.push('', '✅ 没有需要修改的问题');
+  }
+  if (r.topicSignals && r.topicSignals.length) {
+    L.push('', `ℹ️ 改写后仍保留的题材信号词（改措辞无法消除，是否发布需要你决定）：` + group(r.topicSignals).map((g) => `「${g.text}」${g.items.length > 1 ? `×${g.items.length}` : ''}`).join('、'));
   }
   L.push('', `耗时 ${(r.elapsedMs / 1000).toFixed(1)} 秒`);
   return L.join('\n');
